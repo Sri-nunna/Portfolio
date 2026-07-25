@@ -261,6 +261,7 @@
     backdrop-filter: blur(10px); padding: 2.5rem;
     position: relative; overflow: hidden;
     transition: border-color 0.3s, transform 0.3s; cursor: none;
+    display: flex; flex-direction: column;
   }
   .project-card:hover { border-color: rgba(184,150,46,0.5); transform: translateY(-6px); }
   .project-card::after {
@@ -285,6 +286,21 @@
     background: rgba(184,150,46,0.1); border: 1px solid rgba(184,150,46,0.2);
     font-size: 0.7rem; letter-spacing: 0.08em; color: var(--gold-light); text-transform: uppercase;
   }
+
+  /* PROJECT GITHUB LINK */
+  .project-link {
+    display: inline-flex; align-items: center; gap: 0.55rem;
+    margin-top: auto; padding-top: 1.5rem; margin-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--gold-light); text-decoration: none;
+    transition: gap 0.3s ease, color 0.3s ease;
+    cursor: none;
+  }
+  .project-link:hover { color: var(--gold); gap: 0.85rem; }
+  .project-link svg { width: 15px; height: 15px; flex-shrink: 0; }
+  .project-link .arrow { transition: transform 0.3s ease; }
+  .project-link:hover .arrow { transform: translateX(3px); }
 
   /* EDUCATION */
   #education { border-top: 1px solid var(--border); }
@@ -594,6 +610,11 @@
         <span class="project-tag">Computer Vision</span>
         <span class="project-tag">Team Project</span>
       </div>
+      <a href="https://github.com/Sri-nunna/cattle-breed-recognition" target="_blank" rel="noopener" class="project-link">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        View on GitHub
+        <span class="arrow">→</span>
+      </a>
     </div>
     <div class="project-card reveal">
       <div class="project-num">02</div>
@@ -605,6 +626,11 @@
         <span class="project-tag">Backtesting</span>
         <span class="project-tag">Data Viz</span>
       </div>
+      <a href="https://github.com/Sri-nunna/AI-POWERED-STOCK-AND-ETF-SIGNAL-GENERATION" target="_blank" rel="noopener" class="project-link">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        View on GitHub
+        <span class="arrow">→</span>
+      </a>
     </div>
     <div class="project-card reveal">
       <div class="project-num">03</div>
@@ -616,6 +642,11 @@
         <span class="project-tag">AI/NLP</span>
         <span class="project-tag">Voice Assistant</span>
       </div>
+      <a href="https://github.com/Sri-nunna/CAREER-GUIDANCE-ASSISTANCE" target="_blank" rel="noopener" class="project-link">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        View on GitHub
+        <span class="arrow">→</span>
+      </a>
     </div>
   </div>
 </section>
